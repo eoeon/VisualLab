@@ -1,0 +1,35 @@
+name = "visual-lab-example"
+main = "2026-12-19-worker.mjs"
+compatibility_date = "2025-10-01"
+workers_dev = false
+preview_urls = false
+upload_source_maps = false
+
+[observability]
+enabled = false
+
+[[durable_objects.bindings]]
+name = "STUDIO"
+class_name = "Studio"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Studio"]
+
+[vars]
+ORIGIN = "https://unconfigured.invalid"
+CERT_SHA256 = ""
+APP_ID = ""
+CONFIG_ID = ""
+BUSINESS_ID = ""
+IG_ID = ""
+READ_CONFIG_VERIFIED = "no"
+SERVER_GET_APPROVED = "no"
+POLICY_PAGES_APPROVED = "no"
+META_PROCESSING_APPROVED = "no"
+MEDIA_PROCESSING_APPROVED = "no"
+FACE_PROCESSING_APPROVED = "no"
+CONNECTIONS_APPROVED = "no"
+RECOVERY_GUARD_APPROVED = "no"
+BISU_CONFIG_VERIFIED = "no"
+ALBUM_LIMIT = "8"
